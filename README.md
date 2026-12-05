@@ -9,7 +9,10 @@ Flutter engineer. I ship production iOS and Android apps — marketplaces, deliv
 
 3+ years as a Flutter developer. Clean Architecture, BLoC / Riverpod, payments, maps, Firebase, real-time updates, Play Store and App Store releases.
 
-Right now: **YouVision** (Warda, Matlop) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
+Right now: **Codgoo** full-time (Falkool World) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
+
+**Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, school activation codes.  
+[Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
 
 **Takkeh** — delivery with live maps and in-app chat. 10K+ downloads in the first year.  
 [Google Play](https://play.google.com/store/apps/details?id=com.mah852.takha) · [App Store](https://apps.apple.com/eg/app/takka/id6502396946)
@@ -36,9 +39,10 @@ Also on both stores: **Matlop**, **Cleaning World**. Alter and MLM are pending r
 
 ## Experience
 
-- **YouVision Technologies** — Flutter Developer (Jan 2025 – Present) · Warda, Matlop
+- **Codgoo** — Flutter Developer, full-time (Jul 2026 – Present) · Falkool World
 - **UD-Tech** — Flutter Developer, part-time (Nov 2024 – Present) · UDH, Alter, MLM, Codency
-- **Codgoo** — Flutter Developer (Dec 2023 – Jan 2025) · Ala Qdk, Dobzz
+- **YouVision Technologies** — Flutter Developer (Jan 2025 – Jul 2026) · Warda, Matlop
+- **Codgoo** — Flutter Developer (Dec 2023 – Dec 2024) · Ala Qdk, Dobzz
 - **Freelance** — independent projects · Takkeh, Cleaning World, ASL
 
 ## Stack
