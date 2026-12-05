@@ -11,7 +11,7 @@ Flutter engineer. I ship production iOS and Android apps — marketplaces, deliv
 
 Right now: **Codgoo** full-time (Falkool World) and **UD-Tech** part-time (UDH, Alter, MLM, Codency).
 
-**Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, school activation codes.  
+**Falkool World** — kids' education platform for schools (Arabic/English): lessons by grade, quizzes, points and leaderboard, Parents Corner, screenshot and screen-recording protection.  
 [Google Play](https://play.google.com/store/apps/details?id=com.codgoo.falkool) · [App Store](https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%84%D9%83%D9%88%D9%84-falkool-world/id6797424084)
 
 **Takkeh** — delivery with live maps and in-app chat. 10K+ downloads in the first year.  
